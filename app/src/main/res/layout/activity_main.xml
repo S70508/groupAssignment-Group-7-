@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Top Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="@color/primary"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <!-- Menu Button (3 bars) -->
+            <ImageButton
+                android:id="@+id/btnMenu"
+                android:layout_width="40dp"
+                android:layout_height="50dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/menu_bar"
+                app:tint="@android:color/white"
+                android:contentDescription="Menu Bar" />
+
+            <!-- App Title -->
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Club Attendance"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <!-- Profile Avatar -->
+            <Button
+                android:id="@+id/btnProfile"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/circle_bg"
+                android:text="N"
+                android:textColor="@color/primary"
+                android:textSize="20sp"/>
+
+        </LinearLayout>
+
+        <!-- Scrollable Content -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            android:background="@color/light_gray">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Welcome Section -->
+                <TextView
+                    android:id="@+id/textWelcome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome!"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Club Name -->
+                <TextView
+                    android:id="@+id/textClubName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Club Name"
+                    android:textSize="22sp"
+                    android:textColor="@color/primary"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Overview Title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Overview"
+                    android:textSize="18sp"
+                    android:textStyle="italic"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Stats Cards Row 1 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="16dp">
+
+                    <!-- Total Members Card -->
+                    <LinearLayout
+                        android:id="@+id/layoutTotalMembers"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/card_bg"
+                        android:padding="12dp"
+                        android:layout_marginEnd="8dp"
+                        android:gravity="center"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground">
+
+
+                        <TextView
+                            android:id="@+id/textTotalMembers"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textSize="20sp"
+                            android:textColor="@color/primary"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Members"
+                            android:textColor="@color/text_dark"
+                            android:textSize="16sp"/>
+                    </LinearLayout>
+
+                    <!-- Last Session Card -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/card_bg"
+                        android:padding="12dp"
+                        android:layout_marginStart="8dp"
+                        android:gravity="center">
+
+
+                        <TextView
+                            android:id="@+id/textLastSession"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="--"
+                            android:textSize="20sp"
+                            android:textColor="@color/primary"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Last Session"
+                            android:textColor="@color/text_dark"
+                            android:textSize="16sp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Attendance Rate Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="110dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg"
+                    android:padding="16dp"
+                    android:layout_marginBottom="20dp"
+                    android:gravity="center">
+
+
+                    <TextView
+                        android:id="@+id/textAttendanceRate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0%"
+                        android:textSize="30sp"
+                        android:textColor="@color/primary"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Attendance Rate"
+                        android:textColor="@color/text_dark"
+                        android:textSize="14sp"/>
+                </LinearLayout>
+
+                <!-- Recent Session Title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Recent Session"
+                    android:textSize="18sp"
+                    android:textStyle="italic"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginBottom="10dp"/>
+
+                <!-- Recent Session Card -->
+                <LinearLayout
+                    android:id="@+id/layoutRecentSession"
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:background="@drawable/card_bg"
+                    android:gravity="center_vertical"
+                    android:padding="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:orientation="horizontal"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground">
+
+                    <!-- Emoji Icon -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📝"
+                        android:textSize="20sp"/>
+
+                    <!-- Session Details -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:paddingLeft="12dp">
+
+                        <TextView
+                            android:id="@+id/textRecentSessionTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Weekly Meeting"
+                            android:textColor="@color/primary"
+                            android:textSize="16sp"/>
+
+                        <TextView
+                            android:id="@+id/textRecentSessionDetails"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Today, 2:00 PM • 15/20 attended"
+                            android:textColor="@color/text_dark"
+                            android:textSize="12sp"/>
+                    </LinearLayout>
+
+                    <!-- Arrow Icon -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="›"
+                        android:textSize="24sp"
+                        android:textColor="@color/primary"/>
+                </LinearLayout>
+
+
+
+                <!-- Quick Actions Title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Quick Actions"
+                    android:textSize="18sp"
+                    android:textStyle="italic"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginBottom="10dp"/>
+
+                <!-- Take Attendance Button -->
+                <Button
+                    android:id="@+id/btnTakeAttendance"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/button_navy"
+                    android:text="TAKE ATTENDANCE"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Manage Members Button -->
+                <Button
+                    android:id="@+id/btnManageMembers"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/button_navy"
+                    android:text="MANAGE MEMBERS"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- View Stats Button -->
+                <Button
+                    android:id="@+id/btnViewStats"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/button_navy"
+                    android:text="VIEW STATISTICS"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Settings Button -->
+                <Button
+                    android:id="@+id/btnSettings"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/button_white"
+                    android:text="SETTINGS"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary"
+                    android:textSize="16sp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp"/>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+    <!-- Navigation Drawer (Sidebar) -->
+    <LinearLayout
+        android:id="@+id/navDrawer"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:elevation="8dp">
+
+        <!-- Drawer Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:orientation="vertical"
+            android:background="@color/primary"
+            android:padding="20dp"
+            android:gravity="bottom">
+
+            <TextView
+                android:id="@+id/tvProfileInitial"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circle_bg_white"
+                android:gravity="center"
+                android:text="?"
+                android:textColor="@color/primary"
+                android:textSize="24sp"/>
+
+            <TextView
+                android:id="@+id/tvProfileName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Name"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/tvProfileMatric"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Matric No"
+                android:textColor="@color/text_light"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Navigation Items -->
+        <Button
+            android:id="@+id/btnNavMembers"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@android:color/transparent"
+            android:text="Members List"
+            android:textColor="@color/text_dark"
+            android:textSize="16sp"
+            android:gravity="start|center_vertical"
+            android:padding="20dp"
+            android:drawablePadding="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/light_gray"/>
+
+        <Button
+            android:id="@+id/btnNavAttendance"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@android:color/transparent"
+            android:text="Take Attendance"
+            android:textColor="@color/text_dark"
+            android:textSize="16sp"
+            android:gravity="start|center_vertical"
+            android:padding="20dp"
+            android:drawablePadding="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/light_gray"/>
+
+        <Button
+            android:id="@+id/btnNavHistory"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@android:color/transparent"
+            android:text="Session History"
+            android:textColor="@color/text_dark"
+            android:textSize="16sp"
+            android:gravity="start|center_vertical"
+            android:padding="20dp"
+            android:drawablePadding="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/light_gray"/>
+
+        <Button
+            android:id="@+id/btnNavStatistics"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@android:color/transparent"
+            android:text="Statistics"
+            android:textColor="@color/text_dark"
+            android:textSize="16sp"
+            android:gravity="start|center_vertical"
+            android:padding="20dp"
+            android:drawablePadding="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/light_gray"/>
+
+        <Button
+            android:id="@+id/btnNavSettings"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@android:color/transparent"
+            android:text="Settings"
+            android:textColor="@color/text_dark"
+            android:textSize="16sp"
+            android:gravity="start|center_vertical"
+            android:padding="20dp"
+            android:drawablePadding="16dp"/>
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/btnNavLogout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@color/light_gray"
+            android:text="Logout"
+            android:textColor="@color/error_red"
+            android:textSize="16sp"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>

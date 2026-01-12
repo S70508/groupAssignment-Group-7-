@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@color/white"
+    android:elevation="4dp"
+    android:layout_marginBottom="8dp"
+    android:clipToPadding="false">
+
+    <!-- Session Title -->
+    <TextView
+        android:id="@+id/textSessionTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Session Title"
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+
+    <!-- Session Stats (Date • Present/Total (%)) -->
+    <TextView
+        android:id="@+id/textSessionStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="01 Jan 2026 • 5/10 (50%)"
+        android:textColor="@color/gray"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"/>
+</LinearLayout>

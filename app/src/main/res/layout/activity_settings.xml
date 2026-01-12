@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_gray">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="@color/primary"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:layout_marginBottom="15dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="45dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/arrow_back"
+                app:tint="@android:color/white"
+                android:contentDescription="Back" />
+
+            <TextView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="Settings"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+            <View
+                android:layout_width="40dp"
+                android:layout_height="50dp" />
+
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+        <!-- Club Info Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Club Information"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="15dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <!-- Club Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Club Name"
+                android:textColor="@color/text_dark"
+                android:textStyle="italic"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/textClubName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Club Name"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- President Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="President"
+                android:textStyle="italic"
+                android:textColor="@color/text_dark"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/textPresidentName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="President Name"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_marginBottom="5dp"/>
+
+            <!-- Matric Number -->
+            <TextView
+                android:id="@+id/textPresidentMatric"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AI210123"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"/>
+
+        </LinearLayout>
+
+        <!-- Settings Options -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textSize="20sp"
+            android:textStyle="italic"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Change Club Name -->
+        <Button
+            android:id="@+id/btnChangeClubName"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/button_white"
+            android:drawablePadding="12dp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="Change Club Name"
+            android:textColor="@color/primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Export Data -->
+        <Button
+            android:id="@+id/btnExportData"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/button_white"
+            android:drawablePadding="12dp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="Export Data"
+            android:textColor="@color/primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Clear Data -->
+        <Button
+            android:id="@+id/btnClearData"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/button_white"
+            android:drawablePadding="12dp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="Clear All Data"
+            android:textColor="@color/error_red"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- About -->
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/button_white"
+            android:drawablePadding="12dp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="About"
+            android:textColor="@color/primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/button_navy"
+            android:text="LOGOUT"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+        </ScrollView>
+
+</LinearLayout>

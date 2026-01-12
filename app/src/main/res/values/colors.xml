@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navy Blue Theme -->
+    <color name="primary">#0A192F</color>
+    <color name="primary_dark">#061224</color>
+    <color name="accent">#64FFDA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="text_dark">#333333</color>
+    <color name="text_light">#CCCCCC</color>
+    <color name="error_red">#FF4444</color>
+    <color name="success_green">#00C851</color>
+    <color name="black">#000000</color>
+    <color name="gray">#888888</color>
+
+</resources>
